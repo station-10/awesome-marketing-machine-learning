@@ -24,6 +24,8 @@ All packages are Python based unless otherwise stated. We welcome contributions 
 
 ## Attribution
 
+* [ChannelAttribution](https://github.com/DavideAltomare/ChannelAttribution/tree/master) ![Github Stars](https://img.shields.io/github/stars/DavideAltomare/ChannelAttribution.svg?style=social)
+Python and R library that employs a k-order Markov representation to identify structural correlations in customer journey data.
 * [fractribution](https://github.com/google/fractribution) ![Github Stars](https://img.shields.io/github/stars/google/fractribution.svg?style=social)
  Data driven MTA by Google.
 * [Marketing-Attribution-Models](https://github.com/DP6/Marketing-Attribution-Models) ![Github Stars](https://img.shields.io/github/stars/DP6/Marketing-Attribution-Models.svg?style=social)
