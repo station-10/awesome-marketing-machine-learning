@@ -32,6 +32,8 @@ Python and R library that employs a k-order Markov representation to identify st
  Heuristic and data driven Multi Touch Attribution.
 * [markov-chain-attribution](https://github.com/jerednel/markov-chain-attribution) ![Github Stars](https://img.shields.io/github/stars/jerednel/markov-chain-attribution.svg?style=social)
  Leverages a first order Markov chain to reallocate conversions.
+* [mbuzz-python](https://github.com/mbuzzco/mbuzz-python) ![Github Stars](https://img.shields.io/github/stars/mbuzzco/mbuzz-python.svg?style=social)
+ Python SDK for server-side multi-touch attribution. Framework-agnostic core with Flask middleware.
 * [mta](https://github.com/eeghor/mta) ![Github Stars](https://img.shields.io/github/stars/eeghor/mta.svg?style=social)
  Various data driven Multi Touch Attribution algorithms.
 * [pychattr](https://github.com/jmwoloso/pychattr) ![Github Stars](https://img.shields.io/github/stars/jmwoloso/pychattr.svg?style=social)
