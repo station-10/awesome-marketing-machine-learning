@@ -89,6 +89,7 @@ Python package for querying the Google Analytics Data API for GA4 and displaying
 * [GeoexperimentsResearch](https://github.com/google/GeoexperimentsResearch) ![Github Stars](https://img.shields.io/github/stars/facebookincubator/GeoLift.svg?style=social)
 (R) Open-source implementation of the geo experiment analysis methodology developed at Google (Archived)
 * [GeoLift](https://github.com/facebookincubator/GeoLift) ![Github Stars](https://img.shields.io/github/stars/facebookincubator/GeoLift.svg?style=social)
+* [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
  Geo Experimentation methodology based on Synthetic Control Methods used to measure lift of ad campaigns by Facebook.
 
 ## Media / Marketing Mix Models
