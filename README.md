@@ -105,6 +105,8 @@ Python package for querying the Google Analytics Data API for GA4 and displaying
  Multiplicative Media Media Mix Model.
 * [pymc-marketing](https://github.com/pymc-labs/pymc-marketing) ![Github Stars](https://img.shields.io/github/stars/pymc-labs/pymc-marketing.svg?style=social)
  Bayesian Media Mix, Adstock, Saturation Customer Lifetime Value & Churn models.
+* [rapid-mmm](https://github.com/dataloton/rapid-mmm) ![Github Stars](https://img.shields.io/github/stars/dataloton/rapid-mmm.svg?style=social)
+ Compares Media Mix Models across engines (Meridian, PyMC-Marketing, Robyn and its own Bayesian engine), grades the evidence behind each channel and designs geo tests to settle it. Runs as a local MCP server.
 * [Robyn](https://github.com/facebookexperimental/Robyn) ![Github Stars](https://img.shields.io/github/stars/facebookexperimental/Robyn.svg?style=social)
  (R) Bayesian Media Mix Models by Facebook.
 
